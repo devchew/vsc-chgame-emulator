@@ -1,5 +1,9 @@
 # CHGame Emulator for VS Code
 
+> [!IMPORTANT]
+> **This repository has moved** to [devchew/vsc-chgame-plugins](https://github.com/devchew/vsc-chgame-plugins/tree/main/packages/chgame-emulator)
+> (`packages/chgame-emulator`), together with its history. This one is archived.
+
 Run [CHGame](https://github.com/bateske/CH32SerialBoot) games (WCH CH32X035, RISC-V,
 128x128 ST7735) right inside VS Code. The emulator panel reloads the game every time
 your build output changes, so the loop is: edit → build → watch it restart.
